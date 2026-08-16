@@ -1,0 +1,13 @@
+# ==========================================
+# SYSTEM ARCHITECTURE CONSTRAINTS: VOTE-BOX
+# ==========================================
+- Tech Stack: React (Vite), Tailwind CSS/Inline-Theme JSX, Pure JavaScript Math Primitives.
+- Hardware Profile: Target optimization for 8GB RAM, client-side executions only. No un-optimized nested loops during state updates.
+- File Architecture:
+  * `src/data.js` -> Static data models and constants only.
+  * `src/recommender.js` -> Pure math, similarity calculations, and K-NN recommendation algorithms. No UI markup or state hooks.
+  * `src/App.jsx` -> Isolated UI view layer, reactive local state, and event mappings.
+- Coding Policy:
+  * Never use code truncation, placeholders (`// ... rest of your code`), or incomplete component exports.
+  * Always implement robust edge-case checks (division-by-zero prevention, null-pointer handling for empty vectors).
+  * Enforce strict React hook dependency arrays to prevent stale closures or endless re-render loops.
